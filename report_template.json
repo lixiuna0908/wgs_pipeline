@@ -1,0 +1,383 @@
+{
+  "genetic_testing": {
+    "cn": "基因检测",
+    "ancestryAnalysis": {
+      "cn": "祖源分析",
+      "ancestryComposition": {
+        "cn": "祖源成分",
+        "chineseNations": {
+          "cn": "中华民族",
+          "list": [
+            {
+              "name": "",
+              "percentage": ""
+            }
+          ]
+        },
+        "worldNations": {
+          "cn": "世界其他民族",
+          "list": [
+            {
+              "name": "",
+              "percentage": ""
+            }
+          ]
+        }
+      },
+      "paternalHaplogroup": {
+        "cn": "父亲单倍体",
+        "result": ""
+      },
+      "maternalHaplogroup": {
+        "cn": "母亲单倍体",
+        "result": ""
+      }
+    },
+    "genetic_diseases": {
+      "cn": "遗传性疾病",
+      "all": {
+        "cn": "全部",
+        "respiratory_system": { "cn": "呼吸系统", "analysis": "", "score": "" },
+        "circulatory_system": { "cn": "循环系统", "analysis": "", "score": "" },
+        "nervous_system": { "cn": "神经系统", "analysis": "", "score": "" },
+        "digestive_system": { "cn": "消化系统", "analysis": "", "score": "" },
+        "reproductive_system": { "cn": "生殖系统", "analysis": "", "score": "" },
+        "endocrine_system": { "cn": "内分泌系统", "analysis": "", "score": "" },
+        "urinary_system": { "cn": "泌尿系统", "analysis": "", "score": "" },
+        "musculoskeletal_system": { "cn": "运动系统", "analysis": "", "score": "" },
+        "immune_system": { "cn": "免疫系统", "analysis": "", "score": "" }
+      }
+    },
+    "anti_infectivity": {
+      "cn": "抗感染性",
+      "viruses": {
+        "cn": "病毒",
+        "human_papillomavirus_hpv": { "cn": "人乳头瘤病毒", "analysis": "", "score": "" },
+        "human_immunodeficiency_virus_hiv": { "cn": "人类免疫缺陷病毒", "analysis": "", "score": "" },
+        "hepatitis_virus": { "cn": "肝炎病毒", "analysis": "", "score": "" },
+        "norovirus": { "cn": "诺如病毒", "analysis": "", "score": "" }
+      },
+      "bacteria": {
+        "cn": "细菌",
+        "helicobacter_pylori": { "cn": "幽门螺杆菌", "analysis": "", "score": "" },
+        "mycobacterium_leprae": { "cn": "麻风分枝杆菌", "analysis": "", "score": "" },
+        "mycobacterium_tuberculosis": { "cn": "结核分枝杆菌", "analysis": "", "score": "" }
+      },
+      "fungi": {
+        "cn": "真菌",
+        "candida_albicans": { "cn": "白色念珠菌", "analysis": "", "score": "" },
+        "aspergillus": { "cn": "曲霉菌", "analysis": "", "score": "" },
+        "cryptococcus": { "cn": "隐球菌", "analysis": "", "score": "" },
+        "trichophyton": { "cn": "毛癣菌", "analysis": "", "score": "" },
+        "other_fungal_infections": { "cn": "其他真菌感染", "analysis": "", "score": "" }
+      }
+    },
+    "health_risks": {
+      "cn": "健康风险",
+      "celiac_disease": { "cn": "乳糜泻", "analysis": "", "score": "" },
+      "stroke": { "cn": "脑中风", "analysis": "", "score": "" },
+      "kidney_disease": { "cn": "肾脏病", "analysis": "", "score": "" },
+      "autoimmune_hepatitis": { "cn": "自身免疫肝炎", "analysis": "", "score": "" },
+      "primary_sclerosing_cholangitis": { "cn": "原发性硬化性胆管炎", "analysis": "", "score": "" },
+      "sjogren_s_syndrome": { "cn": "干燥综合征", "analysis": "", "score": "" },
+      "neuroblastoma": { "cn": "成神经细胞瘤", "analysis": "", "score": "" },
+      "developmental_dyslexia": { "cn": "发育性阅读障碍", "analysis": "", "score": "" },
+      "sporadic_atrial_fibrillation": { "cn": "散发性心房颤动", "analysis": "", "score": "" },
+      "hypothyroidism": { "cn": "甲状腺机能机能减退症", "analysis": "", "score": "" },
+      "venous_thromboembolism": { "cn": "静脉血栓栓塞", "analysis": "", "score": "" },
+      "chronic_lymphocytic_leukemia": { "cn": "慢性淋巴细胞白血病", "analysis": "", "score": "" },
+      "type_2_diabetes": { "cn": "2型糖尿病", "analysis": "", "score": "" },
+      "coronary_heart_disease": { "cn": "冠心病", "analysis": "", "score": "" },
+      "alzheimer_s_disease": { "cn": "阿尔茨海默症", "analysis": "", "score": "" },
+      "parkinson_s_disease": { "cn": "帕金森病", "analysis": "", "score": "" },
+      "systemic_lupus_erythematosus": { "cn": "系统性红斑狼疮", "analysis": "", "score": "" },
+      "rheumatoid_arthritis": { "cn": "类风湿关节炎", "analysis": "", "score": "" },
+      "inflammatory_bowel_disease": { "cn": "炎症性肠病", "analysis": "", "score": "" }
+    },
+    "medication_guide": {
+      "cn": "用药指南",
+      "cardiovascular": { "cn": "心血管", "analysis": "", "score": "" },
+      "hypertension": { "cn": "高血压", "analysis": "", "score": "" },
+      "diabetes": { "cn": "糖尿病", "analysis": "", "score": "" },
+      "anti_infection": { "cn": "抗感染", "analysis": "", "score": "" }
+    },
+    "genetic_traits": {
+      "cn": "遗传特征",
+      "photic_sneeze_reflex": { "cn": "见光喷嚏", "analysis": "", "score": "" },
+      "genetic_height": { "cn": "基因身高", "analysis": "", "score": "" },
+      "absolute_pitch": { "cn": "绝对音准", "analysis": "", "score": "" },
+      "alcohol_flushing": { "cn": "酒精性脸红", "analysis": "", "score": "" },
+      "earwax_type": { "cn": "耳垢类型", "analysis": "", "score": "" },
+      "blood_glucose_type": { "cn": "血糖类型", "analysis": "", "score": "" },
+      "apoe_genotype": { "cn": "apoe分型", "analysis": "", "score": "" },
+      "bitterness_sensitivity": { "cn": "苦味敏感度", "analysis": "", "score": "" },
+      "deep_sleep": { "cn": "深度睡眠", "analysis": "", "score": "" },
+      "abo_blood_group": { "cn": "abo血型", "analysis": "", "score": "" },
+      "smoking_propensity": { "cn": "吸烟倾向", "analysis": "", "score": "" },
+      "error_avoidance_propensity": { "cn": "避错倾向", "analysis": "", "score": "" }
+    },
+    "lifestyle_guidance": {
+      "cn": "生活指导",
+      "impact_of_smoking": {
+        "cn": "吸烟的影响",
+        "smoking_and_esophageal_cancer": { "cn": "吸烟对食管癌", "analysis": "", "score": "" },
+        "smoking_and_lung_cancer": { "cn": "吸烟对肺癌", "analysis": "", "score": "" },
+        "smoking_and_hypertension": { "cn": "吸烟对高血压", "analysis": "", "score": "" },
+        "smoking_and_coronary_heart_disease": { "cn": "吸烟对冠心病", "analysis": "", "score": "" },
+        "smoking_and_bladder_cancer": { "cn": "吸烟对膀胱癌", "analysis": "", "score": "" },
+        "smoking_and_breast_cancer": { "cn": "吸烟对乳腺癌", "analysis": "", "score": "" },
+        "smoking_and_gastric_cancer": { "cn": "吸烟对胃癌", "analysis": "", "score": "" },
+        "smoking_and_colorectal_cancer": { "cn": "吸烟对结直肠癌", "analysis": "", "score": "" }
+      },
+      "impact_of_alcohol": {
+        "cn": "饮酒的影响",
+        "drinking_and_coronary_heart_disease": { "cn": "饮酒对冠心病", "analysis": "", "score": "" },
+        "drinking_and_colorectal_cancer": { "cn": "饮酒对结直肠癌", "analysis": "", "score": "" },
+        "drinking_and_bladder_cancer": { "cn": "饮酒对膀胱癌", "analysis": "", "score": "" },
+        "drinking_and_esophageal_cancer": { "cn": "饮酒对食管癌", "analysis": "", "score": "" },
+        "drinking_and_lung_cancer": { "cn": "饮酒对肺癌", "analysis": "", "score": "" },
+        "drinking_and_hypertension": { "cn": "饮酒对高血压", "analysis": "", "score": "" }
+      }
+    },
+    "nutritional_metabolism": {
+      "cn": "营养代谢",
+      "carbohydrate_metabolism": {
+        "cn": "糖代谢",
+        "carbohydrate_sensitivity": { "cn": "碳水化合物敏感度", "analysis": "", "score": "" },
+        "insulin_sensitivity": { "cn": "胰岛素敏感度", "analysis": "", "score": "" },
+        "satiety_control_ability": { "cn": "饱腹感调控能力", "analysis": "", "score": "" }
+      },
+      "fat_metabolism": {
+        "cn": "脂肪代谢",
+        "fat_metabolic_capacity": { "cn": "脂肪代谢能力", "analysis": "", "score": "" },
+        "saturated_fatty_acid_sensitivity": { "cn": "饱和脂肪酸敏感度", "analysis": "", "score": "" },
+        "obesity_risk_propensity": { "cn": "肥胖风险倾向", "analysis": "", "score": "" }
+      },
+      "protein_metabolism": {
+        "cn": "蛋白质代谢",
+        "muscle_synthesis_capacity": { "cn": "肌肉合成能力", "analysis": "", "score": "" },
+        "purine_uric_acid_metabolism": { "cn": "嘌呤/尿酸代谢能力", "analysis": "", "score": "" },
+        "gluten_tolerance": { "cn": "谷蛋白（麸质）耐受性", "analysis": "", "score": "" }
+      },
+      "vitamin_metabolism": {
+        "cn": "维生素代谢",
+        "vitamin_d_metabolism": { "cn": "维生素d代谢能力", "analysis": "", "score": "" },
+        "folate_vitamin_b9_metabolism": { "cn": "叶酸（维生素b9）代谢能力", "analysis": "", "score": "" },
+        "vitamin_b12_absorption": { "cn": "维生素b12吸收能力", "analysis": "", "score": "" },
+        "vitamin_a_c_e_requirements": { "cn": "维生素a/c/e需求", "analysis": "", "score": "" }
+      },
+      "mineral_metabolism": {
+        "cn": "矿物质代谢",
+        "calcium_absorption_and_metabolism": { "cn": "钙吸收与代谢能力", "analysis": "", "score": "" },
+        "iron_metabolism": { "cn": "铁代谢能力", "analysis": "", "score": "" },
+        "zinc_metabolism": { "cn": "锌代谢能力", "analysis": "", "score": "" },
+        "sodium_salt_sensitivity": { "cn": "钠（盐）敏感度", "analysis": "", "score": "" }
+      },
+      "special_metabolism": {
+        "cn": "特殊代谢能力",
+        "alcohol_metabolism": { "cn": "酒精代谢能力", "analysis": "", "score": "" },
+        "caffeine_metabolism": { "cn": "咖啡因代谢能力", "analysis": "", "score": "" },
+        "lactose_metabolism": { "cn": "乳糖代谢能力", "analysis": "", "score": "" }
+      }
+    },
+    "exposure_risks": {
+      "cn": "暴露风险",
+      "food_exposure_risks": {
+        "cn": "食物暴露风险",
+        "nuts": { "cn": "坚果", "analysis": "", "score": "" },
+        "high_salt_diet": { "cn": "高盐饮食", "analysis": "", "score": "" },
+        "wheat_products": { "cn": "小麦制品", "analysis": "", "score": "" },
+        "processed_meat": { "cn": "加工肉类", "analysis": "", "score": "" },
+        "eggs": { "cn": "鸡蛋", "analysis": "", "score": "" },
+        "milk": { "cn": "牛奶", "analysis": "", "score": "" },
+        "peaches": { "cn": "桃子", "analysis": "", "score": "" },
+        "shrimp": { "cn": "虾", "analysis": "", "score": "" },
+        "peanuts": { "cn": "花生", "analysis": "", "score": "" }
+      },
+      "occupational_environment_risks": {
+        "cn": "工作环境风险",
+        "occupational_stress": { "cn": "职业压力", "analysis": "", "score": "" },
+        "mineral_dust": { "cn": "矿物粉尘", "analysis": "", "score": "" },
+        "hydrogenated_solvents": { "cn": "氢化溶剂", "analysis": "", "score": "" },
+        "industrial_fumes": { "cn": "工业烟气", "analysis": "", "score": "" },
+        "night_shift_work": { "cn": "夜间工作", "analysis": "", "score": "" }
+      }
+    },
+    "physical_examination_assistant": {
+      "cn": "体检分析助手",
+      "lipid_profile_basic": {
+        "cn": "血脂基础",
+        "serum_triglycerides": { "cn": "血清甘油三酯", "analysis": "", "score": "" },
+        "serum_total_cholesterol": { "cn": "血清总胆固醇", "analysis": "", "score": "" },
+        "hdl_cholesterol": { "cn": "血清高密度脂蛋白胆固醇", "analysis": "", "score": "" },
+        "ldl_cholesterol": { "cn": "血清低密度脂蛋白胆固醇", "analysis": "", "score": "" }
+      },
+      "lipid_profile_advanced": {
+        "cn": "血脂高级",
+        "apoliproprotein_a1": { "cn": "载脂蛋白a1", "analysis": "", "score": "" },
+        "apoliproprotein_b": { "cn": "载脂蛋白b", "analysis": "", "score": "" },
+        "apoliproprotein_a": { "cn": "载脂蛋白(a)", "analysis": "", "score": "" }
+      },
+      "complete_blood_count_cbc": {
+        "cn": "血常规",
+        "rbc_count": { "cn": "红细胞计数", "analysis": "", "score": "" },
+        "wbc_count": { "cn": "白细胞技术", "analysis": "", "score": "" },
+        "hemoglobin": { "cn": "血红蛋白", "analysis": "", "score": "" },
+        "platelet_count": { "cn": "血小板计数", "analysis": "", "score": "" },
+        "hematocrit": { "cn": "红细胞压积", "analysis": "", "score": "" },
+        "mean_corpuscular_volume_mcv": { "cn": "平均红细胞体积", "analysis": "", "score": "" },
+        "mean_corpuscular_hemoglobin_mch": { "cn": "平均红细胞血红蛋白量", "analysis": "", "score": "" },
+        "mean_corpuscular_hemoglobin_concentration_mchc": { "cn": "平均红细胞血红蛋白浓度", "analysis": "", "score": "" },
+        "red_cell_distribution_width_rdw": { "cn": "红细胞分布宽度", "analysis": "", "score": "" },
+        "neutrophil_count": { "cn": "中性粒细胞计数", "analysis": "", "score": "" },
+        "lymphocyte_count": { "cn": "淋巴细胞计数", "analysis": "", "score": "" },
+        "monocyte_count": { "cn": "单核细胞计数", "analysis": "", "score": "" },
+        "eosinophil_count": { "cn": "嗜酸性粒细胞计数", "analysis": "", "score": "" },
+        "basophil_count": { "cn": "嗜碱性粒细胞计数", "analysis": "", "score": "" },
+        "neutrophil_percentage": { "cn": "中性粒细胞百分比", "analysis": "", "score": "" },
+        "lymphocyte_percentage": { "cn": "淋巴细胞百分比", "analysis": "", "score": "" },
+        "monocyte_percentage": { "cn": "单核细胞百分比", "analysis": "", "score": "" },
+        "eosinophil_percentage": { "cn": "嗜酸性粒细胞百分比", "analysis": "", "score": "" },
+        "basophil_percentage": { "cn": "嗜碱性粒细胞百分比", "analysis": "", "score": "" },
+        "plateletcrit": { "cn": "血小板压积", "analysis": "", "score": "" },
+        "mean_platelet_volume_mpv": { "cn": "平均血小板体积", "analysis": "", "score": "" },
+        "platelet_distribution_width_pdw": { "cn": "血小板分布宽度", "analysis": "", "score": "" },
+        "large_platelet_ratio": { "cn": "大血小板比率", "analysis": "", "score": "" },
+        "reticulocyte_count": { "cn": "网织红细胞计数", "analysis": "", "score": "" },
+        "reticulocyte_percentage": { "cn": "网织红细胞百分比", "analysis": "", "score": "" },
+        "immature_reticulocyte_fraction_irf": { "cn": "未成熟网织红细胞比率", "analysis": "", "score": "" },
+        "low_fluorescence_reticulocytes": { "cn": "低荧光强度网织红细胞", "analysis": "", "score": "" },
+        "medium_fluorescence_reticulocytes": { "cn": "中荧光强度网织红细胞", "analysis": "", "score": "" },
+        "high_fluorescence_reticulocytes": { "cn": "高荧光强度网织红细胞", "analysis": "", "score": "" },
+        "erythrocyte_sedimentation_rate_esr": { "cn": "红细胞沉降率", "analysis": "", "score": "" },
+        "high_sensitivity_c_reactive_protein_hscrp": { "cn": "超敏c反应蛋白", "analysis": "", "score": "" },
+        "fibrinogen": { "cn": "纤维蛋白原", "analysis": "", "score": "" },
+        "prothrombin_time_pt": { "cn": "凝血酶原时间", "analysis": "", "score": "" },
+        "activated_partial_thromboplastin_time_aptt": { "cn": "活化部分凝血酶时间", "analysis": "", "score": "" }
+      }
+    },
+    "dietary_preferences": {
+      "cn": "饮食偏好",
+      "staple_foods": {
+        "cn": "主食",
+        "whole_grain_cereal_preference": { "cn": "全谷物麦片偏好", "analysis": "", "score": "" },
+        "savory_cracker_preference": { "cn": "咸味饼干偏好", "analysis": "", "score": "" },
+        "pretzel_lye_bread_preference": { "cn": "碱水面包偏好", "analysis": "", "score": "" },
+        "white_bread_preference": { "cn": "白面包偏好", "analysis": "", "score": "" },
+        "cornflakes_preference": { "cn": "玉米片偏好", "analysis": "", "score": "" },
+        "oatmeal_preference": { "cn": "燕麦粥偏好", "analysis": "", "score": "" },
+        "potato_chip_preference": { "cn": "薯片偏好", "analysis": "", "score": "" },
+        "french_fries_preference": { "cn": "薯条偏好", "analysis": "", "score": "" },
+        "pizza_preference": { "cn": "披萨偏好", "analysis": "", "score": "" },
+        "croissant_preference": { "cn": "可颂偏好", "analysis": "", "score": "" }
+      },
+      "meat": {
+        "cn": "肉类",
+        "red_meat_preference": { "cn": "红肉偏好", "analysis": "", "score": "" },
+        "white_meat_preference": { "cn": "白肉偏好", "analysis": "", "score": "" },
+        "processed_meat_preference": { "cn": "加工肉类偏好", "analysis": "", "score": "" }
+      }
+    },
+    "research_projects": {
+      "cn": "研究项目",
+      "acrophobia": { "cn": "恐高症", "analysis": "", "score": "" },
+      "toe_length": { "cn": "脚趾长度", "analysis": "", "score": "" },
+      "redundant_prepuce": { "cn": "包皮过长", "analysis": "", "score": "" },
+      "left_handedness": { "cn": "左撇子", "analysis": "", "score": "" },
+      "tongue_rolling": { "cn": "卷舌", "analysis": "", "score": "" },
+      "sad_nipple_syndrome": { "cn": "伤心乳头综合征", "analysis": "", "score": "" },
+      "durian_preference": { "cn": "榴莲喜好", "analysis": "", "score": "" },
+      "mosquito_attraction": { "cn": "招蚊子", "analysis": "", "score": "" },
+      "hla_typing": { "cn": "hla分型", "analysis": "", "score": "" }
+    },
+    "psychological_traits": {
+      "cn": "心理特质",
+      "personality_traits": {
+        "cn": "人格特色",
+        "openness_to_experience": { "cn": "经验开放型", "analysis": "", "score": "" },
+        "conscientiousness": { "cn": "尽责型", "analysis": "", "score": "" },
+        "agreeableness": { "cn": "宜人型", "analysis": "", "score": "" },
+        "extraversion": { "cn": "外向型", "analysis": "", "score": "" },
+        "emotional_stability": { "cn": "情绪稳定型", "analysis": "", "score": "" }
+      },
+      "decision_tendencies": {
+        "cn": "决策倾向",
+        "risk_preference": { "cn": "风险偏好", "analysis": "", "score": "" },
+        "decision_making_ability": { "cn": "决策能力", "analysis": "", "score": "" },
+        "impulsivity": { "cn": "冲动性", "analysis": "", "score": "" },
+        "delayed_gratification_ability": { "cn": "延迟满足能力", "analysis": "", "score": "" }
+      }
+    },
+    "exercise_genetics": {
+      "cn": "运动基因",
+      "basal_metabolism": {
+        "cn": "基础代谢",
+        "saturated_fat_sensitivity": { "cn": "饱和脂肪敏感性", "analysis": "", "score": "" },
+        "carbohydrate_sensitivity": { "cn": "碳水化合物敏感性", "analysis": "", "score": "" },
+        "caffeine_sensitivity": { "cn": "咖啡因敏感性", "analysis": "", "score": "" },
+        "total_calorie_intake_propensity": { "cn": "总热量摄入倾向", "analysis": "", "score": "" },
+        "carbohydrate_intake_propensity": { "cn": "碳水化合物摄入倾向", "analysis": "", "score": "" }
+      },
+      "physical_traits": {
+        "cn": "体质特征",
+        "endurance": { "cn": "耐力", "analysis": "", "score": "" },
+        "explosive_power": { "cn": "爆发力", "analysis": "", "score": "" }
+      },
+      "weight_traits": {
+        "cn": "体重特征",
+        "diet_impact_on_weight": { "cn": "饮食对体重的影响", "analysis": "", "score": "" },
+        "exercise_impact_on_weight": { "cn": "运动对体重的影响", "analysis": "", "score": "" }
+      }
+    },
+    "skin_characteristics": {
+      "cn": "皮肤特征",
+      "collagen_retention_ability": { "cn": "胶原蛋白保持能力", "analysis": "", "score": "" },
+      "anti_eyelid_sagging_ability": { "cn": "抗眼睑松弛能力", "analysis": "", "score": "" },
+      "skin_anti_wrinkle_ability": { "cn": "皮肤抗皱能力", "analysis": "", "score": "" },
+      "skin_anti_photoaging_ability": { "cn": "皮肤抗光老化能力", "analysis": "", "score": "" },
+      "skin_moisturizing_ability": { "cn": "皮肤保湿能力", "analysis": "", "score": "" },
+      "anti_freckle_ability": { "cn": "抗雀斑能力", "analysis": "", "score": "" },
+      "anti_glycation_ability": { "cn": "抗糖化能力", "analysis": "", "score": "" },
+      "antioxidant_ability": { "cn": "抗氧化能力", "analysis": "", "score": "" },
+      "anti_tanning_ability": { "cn": "抗晒黑反应能力", "analysis": "", "score": "" },
+      "varicose_vein_resistance": { "cn": "抵御静脉曲张能力", "analysis": "", "score": "" },
+      "cellulite_resistance": { "cn": "抵御脂肪团能力", "analysis": "", "score": "" },
+      "acne_resistance": { "cn": "抵御粉刺能力", "analysis": "", "score": "" },
+      "skin_elasticity": { "cn": "皮肤弹性", "analysis": "", "score": "" },
+      "anti_hyperpigmentation": { "cn": "抗色素沉着能力", "analysis": "", "score": "" },
+      "pore_tightening_ability": { "cn": "毛孔紧致能力", "analysis": "", "score": "" },
+      "skin_repair_capacity": { "cn": "皮肤修复能力", "analysis": "", "score": "" }
+    },
+    "genetic_propensities": {
+      "cn": "遗传倾向",
+      "physical_appearance": {
+        "cn": "外貌特征",
+        "double_eyelid_propensity": { "cn": "双眼皮倾向性", "analysis": "", "score": "" },
+        "waist_to_hip_ratio": { "cn": "腰臀比", "analysis": "", "score": "" },
+        "widow_s_peak_propensity": { "cn": "美人尖倾向性", "analysis": "", "score": "" },
+        "free_earlobes_propensity": { "cn": "游离耳垂倾向性", "analysis": "", "score": "" },
+        "2d_4d_digit_ratio": { "cn": "食指无名指长度比", "analysis": "", "score": "" },
+        "thick_hair_propensity": { "cn": "浓密头发倾向性", "analysis": "", "score": "" },
+        "large_nail_plate_propensity": { "cn": "大指甲板倾向性", "analysis": "", "score": "" },
+        "curly_hair_propensity": { "cn": "卷发倾向性", "analysis": "", "score": "" },
+        "thick_eyebrows_propensity": { "cn": "浓眉倾向性", "analysis": "", "score": "" },
+        "unibrow_propensity": { "cn": "连眉倾向性", "analysis": "", "score": "" },
+        "dimple_propensity": { "cn": "酒窝倾向性", "analysis": "", "score": "" },
+        "tongue_rolling_propensity": { "cn": "舌卷曲倾向性", "analysis": "", "score": "" },
+        "bent_little_finger_propensity": { "cn": "小指弯曲倾向性", "analysis": "", "score": "" },
+        "earwax_type_propensity": { "cn": "耳垢类型倾向性", "analysis": "", "score": "" },
+        "high_hairline_propensity": { "cn": "发际线形状偏高", "analysis": "", "score": "" },
+        "nail_lunula_visibility": { "cn": "指甲月牙明显度", "analysis": "", "score": "" },
+        "genetic_height_propensity": { "cn": "身高遗传倾向", "analysis": "", "score": "" },
+        "forehead_height_propensity": { "cn": "额头高度倾向", "analysis": "", "score": "" },
+        "face_shape_propensity": { "cn": "脸型倾向", "analysis": "", "score": "" },
+        "iris_color_propensity": { "cn": "瞳孔颜色倾向", "analysis": "", "score": "" },
+        "eyelash_length_propensity": { "cn": "睫毛长度倾向", "analysis": "", "score": "" },
+        "eyebrow_shape_propensity": { "cn": "眉毛形状倾向", "analysis": "", "score": "" },
+        "hair_color_propensity": { "cn": "头发颜色倾向", "analysis": "", "score": "" },
+        "skin_tone_propensity": { "cn": "皮肤色倾向", "analysis": "", "score": "" },
+        "body_hair_density_propensity": { "cn": "体毛密度倾向", "analysis": "", "score": "" }
+      }
+    }
+  }
+}

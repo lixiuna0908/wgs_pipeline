@@ -1,0 +1,4 @@
+[llm]
+base_url = "https://api.modelarts-maas.com/v2"
+api_key = "_M2F7opcKr7gkOpYucHz4v9anA_HpcMME9uKOa9jlPcIsJCs8-EeXHaL4-tpw4ow8vWuzw0QnuBpUYsgXvVgsA"
+model = "deepseek-v3.2"
